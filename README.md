@@ -6,6 +6,8 @@ draws its path in realtime, finds the bounce point, and classifies the delivery
 
 Works on recorded video **and** a live webcam.
 
+**🎥 Demo Video:** [Watch the tracker in action](https://drive.google.com/file/d/1xz45KZAf9MEDz28wyRmJddk3lYsEBcab/view?usp=sharing)
+
 ## How it works
 
 1. **Detect** — blur → HSV colour mask → clean up → take the **largest** colour
